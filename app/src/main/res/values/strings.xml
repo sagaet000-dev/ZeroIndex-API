@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">Zero Index</string>
+    <string name="splash_developer_credit">Developed by Aras Yorguner | Zero Index</string>
+    <string name="splash_tagline">Yeni Nesil Yapay Zeka &amp; Kodlama Motoru</string>
+    <string name="engine_badge">Zero Index Engine</string>
+
+    <!-- Modes -->
+    <string name="mode_general">Genel Asistan</string>
+    <string name="mode_coding">Kodlama Uzmanı</string>
+    <string name="mode_study">Ders &amp; Ödev</string>
+    <string name="mode_creative">Yaratıcı Yazarlık</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_input_placeholder">Zero Index\'e bir şey sor veya kod yazdır…</string>
+    <string name="chat_new_session">Yeni Sohbet</string>
+    <string name="chat_welcome_title">Zero Index Hazır</string>
+    <string name="chat_welcome_subtitle">Kodlama, analiz, ders yardımı veya yaratıcı fikirler için bir mod seç ve yazmaya başla.</string>
+    <string name="chat_engine_thinking">Zero Index Engine düşünüyor…</string>
+    <string name="chat_listening">Dinleniyor… konuşabilirsiniz</string>
+    <string name="chat_copy_code">Kodu Kopyala</string>
+    <string name="chat_copied">Kopyalandı</string>
+    <string name="chat_copy_response">Yanıtı Kopyala</string>
+    <string name="chat_regenerate">Yeniden Üret</string>
+    <string name="chat_speak">Sesli Oku</string>
+    <string name="chat_stop_speaking">Durdur</string>
+    <string name="chat_stop_generation">Üretimi Durdur</string>
+    <string name="chat_attach_photo">Fotoğraf Ekle</string>
+    <string name="chat_attach_file">Kod / Metin Dosyası Ekle</string>
+    <string name="chat_voice_input">Sesli Giriş</string>
+    <string name="chat_send">Gönder</string>
+    <string name="chat_remove_attachment">Eki Kaldır</string>
+    <string name="chat_mic_permission_denied">Sesli giriş için mikrofon izni gereklidir.</string>
+    <string name="chat_speech_unavailable">Bu cihazda ses tanıma servisi kullanılamıyor.</string>
+    <string name="chat_tts_unavailable">Sesli okuma bu cihazda başlatılamadı.</string>
+    <string name="chat_file_read_error">Dosya okunamadı. Lütfen geçerli bir metin veya kod dosyası seçin.</string>
+    <string name="chat_image_read_error">Görsel yüklenemedi. Lütfen tekrar deneyin.</string>
+    <string name="chat_retry">Tekrar Dene</string>
+
+    <!-- Drawer -->
+    <string name="drawer_title">Sohbet Geçmişi</string>
+    <string name="drawer_empty_title">Henüz sohbet yok</string>
+    <string name="drawer_empty_subtitle">İlk sorunu sorduğunda konuşmaların burada yerel olarak saklanır.</string>
+    <string name="drawer_delete_chat">Sohbeti Sil</string>
+    <string name="drawer_rename_chat">Başlığı Düzenle</string>
+    <string name="drawer_rename_placeholder">Sohbet başlığı</string>
+    <string name="drawer_settings_about">Ayarlar &amp; Hakkında</string>
+    <string name="drawer_open_menu">Menüyü Aç</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_save">Kaydet</string>
+    <string name="action_delete">Sil</string>
+    <string name="action_back">Geri</string>
+
+    <!-- Settings & About -->
+    <string name="settings_title">Ayarlar &amp; Hakkında</string>
+    <string name="settings_appearance">Görünüm ve Tema</string>
+    <string name="theme_dark">Karanlık (Cyber Dark)</string>
+    <string name="theme_light">Aydınlık (Clean Light)</string>
+    <string name="theme_system">Sistem Varsayılanı</string>
+    <string name="settings_storage">Yerel Veri Yönetimi</string>
+    <string name="settings_clear_history">Tüm Sohbet Geçmişini Temizle</string>
+    <string name="settings_clear_history_desc">Yerel SQLite/Room veritabanındaki tüm konuşmaları kalıcı olarak siler.</string>
+    <string name="settings_clear_confirm_title">Tüm geçmiş silinsin mi?</string>
+    <string name="settings_clear_confirm_body">Kayıtlı tüm sohbetler ve mesajlar kalıcı olarak kaldırılacak. Bu işlem geri alınamaz.</string>
+    <string name="settings_history_cleared">Tüm sohbet geçmişi temizlendi.</string>
+    <string name="about_section_title">Geliştirici &amp; Kimlik</string>
+    <string name="about_dev_name">Aras Yorguner</string>
+    <string name="about_dev_bio">13 yaşında • Lider Koleji 7. Sınıf Öğrencisi</string>
+    <string name="about_dev_statement">Zero Index, kodlama, öğrenme, analiz ve yaratıcı üretim için sıfırdan tasarlanmış yeni nesil mobil yapay zeka asistanıdır.</string>
+    <string name="about_architecture_title">Güvenli Mimari</string>
+    <string name="about_architecture_body">Zero Index Engine, istemci tarafında API anahtarı saklamadan doğrulamalı güvenli bağlantı ve yerel Room veritabanı ile çalışır.</string>
+    <string name="about_version">Sürüm 1.0 • Zero Index Engine</string>
+
+    <!-- Zero Index API Developer Portal -->
+    <string name="api_portal_title">Zero Index API</string>
+    <string name="api_portal_subtitle">API Key üret • Web &amp; uygulamana bağla</string>
+    <string name="api_portal_hero_title">Zero Index\'i Kendi Projelerine Bağla</string>
+    <string name="api_portal_hero_desc">Kendi Zero Index API anahtarlarını buradan üret, web sitene, oyununa veya mobil uygulamana saniyeler içinde entegre et.</string>
+    <string name="api_portal_server_title">API Sunucu Adresi</string>
+    <string name="api_portal_server_desc">Dağıttığın Zero Index API (Vercel / Cloudflare / VPS) adresini girersen sunucu onaylı anahtarlar anında üretilir. Boş bırakırsan güvenli yerel anahtar oluşturulur.</string>
+    <string name="api_portal_server_label">Zero Index API URL</string>
+    <string name="api_portal_save_check">Kaydet &amp; Sunucuyu Test Et</string>
+    <string name="api_portal_create_title">Yeni API Anahtarı Oluştur</string>
+    <string name="api_portal_key_label">Proje / Uygulama Adı</string>
+    <string name="api_portal_default_model">Varsayılan Zero Index Modeli</string>
+    <string name="api_portal_create_button">API Key Oluştur</string>
+    <string name="api_portal_keys_title">Oluşturulan API Anahtarları</string>
+    <string name="api_portal_keys_empty">Henüz bir API anahtarı oluşturmadın. Yukarıdan proje adını yazıp ilk Zero Index anahtarını üretebilirsin.</string>
+    <string name="api_portal_docs_title">Web &amp; Uygulama Entegrasyon Kodları</string>
+    <string name="api_portal_docs_desc">Yukarıdan bir anahtara dokunarak seçebilir, ardından hazır kodu kopyalayıp projene doğrudan yapıştırabilirsin.</string>
+</resources>

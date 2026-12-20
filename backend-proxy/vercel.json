@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Access-Control-Allow-Methods", "value": "GET, POST, OPTIONS" },
+        { "key": "Access-Control-Allow-Headers", "value": "Content-Type, Authorization, x-zero-index-token, x-api-key" }
+      ]
+    }
+  ],
+  "rewrites": [
+    { "source": "/api/chat", "destination": "/api/chat.js" },
+    { "source": "/v1/chat", "destination": "/api/chat.js" },
+    { "source": "/v1/chat/completions", "destination": "/api/completions.js" },
+    { "source": "/v1/models", "destination": "/api/models.js" },
+    { "source": "/v1/keys/issue", "destination": "/api/keys.js" },
+    { "source": "/health", "destination": "/api/health.js" }
+  ]
+}
